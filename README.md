@@ -48,7 +48,7 @@ Average Surface Distance (ASD): This evaluation metric measures the overall typi
 Sensitivity and Precision: Sensitivity measures how much of the actual ROI is successfully detected whereas precision is a measure of how well the model is actually detecting the ROI. High  precision means that when the model says it found the ROI, it is almost always right and rarely includes mistakes
 Relative volume difference: This measures how much a volume has changed or differs from a reference value, expressed as a percentage or fraction of that reference volume. 
 
-Results (Informally presented- Take a look at this) 
+Results (Informally presented) 
 No augmentation overfits noticeably, while light and heavy both close that gap by a similar amount and land in the same place on validation performance, even though they get there by fitting the training set differently (heavy fits training data least tightly of the three, since it has the most aggressive augmentation)
 Dice, HD95, and ASD showed no significant paired difference between light and heavy augmentation, for either anterior or posterior (all p > 0.45). Overlap with ground truth and boundary distance were statistically not different between the two augmentation levels.
 Anterior hippocampus region sensitivity was significantly different between conditions (p = 0.0054), with light augmentation method higher than heavy augmentation method  (mean 0.870 vs. 0.860; median 0.876 vs. 0.869).
