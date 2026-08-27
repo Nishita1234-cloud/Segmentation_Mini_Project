@@ -1,4 +1,4 @@
-# Hippocampus Segmentation — Mini Project
+# Hippocampus Segmentation
 
 A mini-project for learning how to tune augmentation in medical image segmentation models, using a 3D U-Net to segment the anterior and posterior hippocampus.
 
