@@ -1,6 +1,6 @@
 # Hippocampus Segmentation
 
-A project for understanding how to tune augmentation in medical image segmentation models, using a 3D U-Net to segment the anterior and posterior hippocampus.
+A project that investigates how augmentation might improve segmentation in medical images by using a 3D U-Net to segment the anterior and posterior hippocampus.
 
 ## Goal & Introduction
 
